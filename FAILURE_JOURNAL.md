@@ -1,0 +1,3 @@
+Act1 : Compare chained hash table vs linear-probing table 
+   * Prediction F1: For load factor = 0.5, it is expected to run both hash-tables in O(1). We start by tow arrays with length 2000 for 1000 datas.
+   * Prediction F2: As load factor increases from 0.5 to 0.99, it is expected for linear-probing table to generate a heavy cluster and probe a data like linear search, and for chained hash table it is predicted to build buckets with more than one element, however probing a data will be done in O(1).      
