@@ -1,0 +1,1458 @@
+{
+  "seed": 20260217,
+  "settings": {
+    "m": 1000,
+    "alpha_grid": [
+      0.5,
+      0.6,
+      0.7,
+      0.8,
+      0.9,
+      1.0,
+      1.1,
+      1.2,
+      1.3,
+      1.4,
+      1.5,
+      1.6,
+      1.7,
+      1.8,
+      1.9,
+      2.0
+    ],
+    "tail_trials": 25,
+    "cost_query_policy": "search candidate chains in order; 2 hash evaluations counted"
+  },
+  "load_experiments": [
+    {
+      "alpha": 0.5,
+      "n": 500,
+      "m": 1000,
+      "condition": "d=1",
+      "max_load": 4,
+      "mean_load": 0.5,
+      "variance_load": 0.512,
+      "empty_fraction": 0.605
+    },
+    {
+      "alpha": 0.5,
+      "n": 500,
+      "m": 1000,
+      "condition": "d=2 min",
+      "max_load": 2,
+      "mean_load": 0.5,
+      "variance_load": 0.33,
+      "empty_fraction": 0.54
+    },
+    {
+      "alpha": 0.5,
+      "n": 500,
+      "m": 1000,
+      "condition": "d=3 min",
+      "max_load": 2,
+      "mean_load": 0.5,
+      "variance_load": 0.29,
+      "empty_fraction": 0.52
+    },
+    {
+      "alpha": 0.5,
+      "n": 500,
+      "m": 1000,
+      "condition": "d=4 min",
+      "max_load": 2,
+      "mean_load": 0.5,
+      "variance_load": 0.26,
+      "empty_fraction": 0.505
+    },
+    {
+      "alpha": 0.5,
+      "n": 500,
+      "m": 1000,
+      "condition": "d=2 random",
+      "max_load": 3,
+      "mean_load": 0.5,
+      "variance_load": 0.484,
+      "empty_fraction": 0.601
+    },
+    {
+      "alpha": 0.5,
+      "n": 500,
+      "m": 1000,
+      "condition": "correlated rho=.9",
+      "max_load": 5,
+      "mean_load": 0.5,
+      "variance_load": 0.48,
+      "empty_fraction": 0.598
+    },
+    {
+      "alpha": 0.5,
+      "n": 500,
+      "m": 1000,
+      "condition": "identical choices",
+      "max_load": 4,
+      "mean_load": 0.5,
+      "variance_load": 0.486,
+      "empty_fraction": 0.603
+    },
+    {
+      "alpha": 0.6,
+      "n": 600,
+      "m": 1000,
+      "condition": "d=1",
+      "max_load": 4,
+      "mean_load": 0.6,
+      "variance_load": 0.618,
+      "empty_fraction": 0.558
+    },
+    {
+      "alpha": 0.6,
+      "n": 600,
+      "m": 1000,
+      "condition": "d=2 min",
+      "max_load": 3,
+      "mean_load": 0.6,
+      "variance_load": 0.356,
+      "empty_fraction": 0.457
+    },
+    {
+      "alpha": 0.6,
+      "n": 600,
+      "m": 1000,
+      "condition": "d=3 min",
+      "max_load": 2,
+      "mean_load": 0.6,
+      "variance_load": 0.284,
+      "empty_fraction": 0.422
+    },
+    {
+      "alpha": 0.6,
+      "n": 600,
+      "m": 1000,
+      "condition": "d=4 min",
+      "max_load": 2,
+      "mean_load": 0.6,
+      "variance_load": 0.268,
+      "empty_fraction": 0.414
+    },
+    {
+      "alpha": 0.6,
+      "n": 600,
+      "m": 1000,
+      "condition": "d=2 random",
+      "max_load": 4,
+      "mean_load": 0.6,
+      "variance_load": 0.57,
+      "empty_fraction": 0.54
+    },
+    {
+      "alpha": 0.6,
+      "n": 600,
+      "m": 1000,
+      "condition": "correlated rho=.9",
+      "max_load": 4,
+      "mean_load": 0.6,
+      "variance_load": 0.594,
+      "empty_fraction": 0.547
+    },
+    {
+      "alpha": 0.6,
+      "n": 600,
+      "m": 1000,
+      "condition": "identical choices",
+      "max_load": 4,
+      "mean_load": 0.6,
+      "variance_load": 0.58,
+      "empty_fraction": 0.543
+    },
+    {
+      "alpha": 0.7,
+      "n": 700,
+      "m": 1000,
+      "condition": "d=1",
+      "max_load": 4,
+      "mean_load": 0.7,
+      "variance_load": 0.702,
+      "empty_fraction": 0.503
+    },
+    {
+      "alpha": 0.7,
+      "n": 700,
+      "m": 1000,
+      "condition": "d=2 min",
+      "max_load": 2,
+      "mean_load": 0.7,
+      "variance_load": 0.39,
+      "empty_fraction": 0.39
+    },
+    {
+      "alpha": 0.7,
+      "n": 700,
+      "m": 1000,
+      "condition": "d=3 min",
+      "max_load": 2,
+      "mean_load": 0.7,
+      "variance_load": 0.32799999999999996,
+      "empty_fraction": 0.359
+    },
+    {
+      "alpha": 0.7,
+      "n": 700,
+      "m": 1000,
+      "condition": "d=4 min",
+      "max_load": 2,
+      "mean_load": 0.7,
+      "variance_load": 0.25599999999999995,
+      "empty_fraction": 0.323
+    },
+    {
+      "alpha": 0.7,
+      "n": 700,
+      "m": 1000,
+      "condition": "d=2 random",
+      "max_load": 5,
+      "mean_load": 0.7,
+      "variance_load": 0.714,
+      "empty_fraction": 0.503
+    },
+    {
+      "alpha": 0.7,
+      "n": 700,
+      "m": 1000,
+      "condition": "correlated rho=.9",
+      "max_load": 5,
+      "mean_load": 0.7,
+      "variance_load": 0.7079999999999999,
+      "empty_fraction": 0.504
+    },
+    {
+      "alpha": 0.7,
+      "n": 700,
+      "m": 1000,
+      "condition": "identical choices",
+      "max_load": 6,
+      "mean_load": 0.7,
+      "variance_load": 0.744,
+      "empty_fraction": 0.503
+    },
+    {
+      "alpha": 0.8,
+      "n": 800,
+      "m": 1000,
+      "condition": "d=1",
+      "max_load": 5,
+      "mean_load": 0.8,
+      "variance_load": 0.8300000000000001,
+      "empty_fraction": 0.457
+    },
+    {
+      "alpha": 0.8,
+      "n": 800,
+      "m": 1000,
+      "condition": "d=2 min",
+      "max_load": 3,
+      "mean_load": 0.8,
+      "variance_load": 0.446,
+      "empty_fraction": 0.338
+    },
+    {
+      "alpha": 0.8,
+      "n": 800,
+      "m": 1000,
+      "condition": "d=3 min",
+      "max_load": 2,
+      "mean_load": 0.8,
+      "variance_load": 0.316,
+      "empty_fraction": 0.278
+    },
+    {
+      "alpha": 0.8,
+      "n": 800,
+      "m": 1000,
+      "condition": "d=4 min",
+      "max_load": 2,
+      "mean_load": 0.8,
+      "variance_load": 0.26400000000000007,
+      "empty_fraction": 0.252
+    },
+    {
+      "alpha": 0.8,
+      "n": 800,
+      "m": 1000,
+      "condition": "d=2 random",
+      "max_load": 4,
+      "mean_load": 0.8,
+      "variance_load": 0.7800000000000001,
+      "empty_fraction": 0.449
+    },
+    {
+      "alpha": 0.8,
+      "n": 800,
+      "m": 1000,
+      "condition": "correlated rho=.9",
+      "max_load": 4,
+      "mean_load": 0.8,
+      "variance_load": 0.688,
+      "empty_fraction": 0.418
+    },
+    {
+      "alpha": 0.8,
+      "n": 800,
+      "m": 1000,
+      "condition": "identical choices",
+      "max_load": 4,
+      "mean_load": 0.8,
+      "variance_load": 0.798,
+      "empty_fraction": 0.447
+    },
+    {
+      "alpha": 0.9,
+      "n": 900,
+      "m": 1000,
+      "condition": "d=1",
+      "max_load": 5,
+      "mean_load": 0.9,
+      "variance_load": 0.934,
+      "empty_fraction": 0.415
+    },
+    {
+      "alpha": 0.9,
+      "n": 900,
+      "m": 1000,
+      "condition": "d=2 min",
+      "max_load": 3,
+      "mean_load": 0.9,
+      "variance_load": 0.462,
+      "empty_fraction": 0.28
+    },
+    {
+      "alpha": 0.9,
+      "n": 900,
+      "m": 1000,
+      "condition": "d=3 min",
+      "max_load": 2,
+      "mean_load": 0.9,
+      "variance_load": 0.34199999999999997,
+      "empty_fraction": 0.226
+    },
+    {
+      "alpha": 0.9,
+      "n": 900,
+      "m": 1000,
+      "condition": "d=4 min",
+      "max_load": 2,
+      "mean_load": 0.9,
+      "variance_load": 0.24399999999999997,
+      "empty_fraction": 0.177
+    },
+    {
+      "alpha": 0.9,
+      "n": 900,
+      "m": 1000,
+      "condition": "d=2 random",
+      "max_load": 4,
+      "mean_load": 0.9,
+      "variance_load": 0.8880000000000001,
+      "empty_fraction": 0.404
+    },
+    {
+      "alpha": 0.9,
+      "n": 900,
+      "m": 1000,
+      "condition": "correlated rho=.9",
+      "max_load": 6,
+      "mean_load": 0.9,
+      "variance_load": 0.8480000000000002,
+      "empty_fraction": 0.386
+    },
+    {
+      "alpha": 0.9,
+      "n": 900,
+      "m": 1000,
+      "condition": "identical choices",
+      "max_load": 5,
+      "mean_load": 0.9,
+      "variance_load": 0.89,
+      "empty_fraction": 0.403
+    },
+    {
+      "alpha": 1.0,
+      "n": 1000,
+      "m": 1000,
+      "condition": "d=1",
+      "max_load": 6,
+      "mean_load": 1.0,
+      "variance_load": 1.042,
+      "empty_fraction": 0.376
+    },
+    {
+      "alpha": 1.0,
+      "n": 1000,
+      "m": 1000,
+      "condition": "d=2 min",
+      "max_load": 3,
+      "mean_load": 1.0,
+      "variance_load": 0.52,
+      "empty_fraction": 0.25
+    },
+    {
+      "alpha": 1.0,
+      "n": 1000,
+      "m": 1000,
+      "condition": "d=3 min",
+      "max_load": 2,
+      "mean_load": 1.0,
+      "variance_load": 0.338,
+      "empty_fraction": 0.169
+    },
+    {
+      "alpha": 1.0,
+      "n": 1000,
+      "m": 1000,
+      "condition": "d=4 min",
+      "max_load": 2,
+      "mean_load": 1.0,
+      "variance_load": 0.294,
+      "empty_fraction": 0.147
+    },
+    {
+      "alpha": 1.0,
+      "n": 1000,
+      "m": 1000,
+      "condition": "d=2 random",
+      "max_load": 5,
+      "mean_load": 1.0,
+      "variance_load": 1.008,
+      "empty_fraction": 0.374
+    },
+    {
+      "alpha": 1.0,
+      "n": 1000,
+      "m": 1000,
+      "condition": "correlated rho=.9",
+      "max_load": 6,
+      "mean_load": 1.0,
+      "variance_load": 1.038,
+      "empty_fraction": 0.38
+    },
+    {
+      "alpha": 1.0,
+      "n": 1000,
+      "m": 1000,
+      "condition": "identical choices",
+      "max_load": 7,
+      "mean_load": 1.0,
+      "variance_load": 0.964,
+      "empty_fraction": 0.344
+    },
+    {
+      "alpha": 1.1,
+      "n": 1100,
+      "m": 1000,
+      "condition": "d=1",
+      "max_load": 5,
+      "mean_load": 1.1,
+      "variance_load": 1.078,
+      "empty_fraction": 0.332
+    },
+    {
+      "alpha": 1.1,
+      "n": 1100,
+      "m": 1000,
+      "condition": "d=2 min",
+      "max_load": 3,
+      "mean_load": 1.1,
+      "variance_load": 0.518,
+      "empty_fraction": 0.2
+    },
+    {
+      "alpha": 1.1,
+      "n": 1100,
+      "m": 1000,
+      "condition": "d=3 min",
+      "max_load": 2,
+      "mean_load": 1.1,
+      "variance_load": 0.354,
+      "empty_fraction": 0.132
+    },
+    {
+      "alpha": 1.1,
+      "n": 1100,
+      "m": 1000,
+      "condition": "d=4 min",
+      "max_load": 2,
+      "mean_load": 1.1,
+      "variance_load": 0.284,
+      "empty_fraction": 0.097
+    },
+    {
+      "alpha": 1.1,
+      "n": 1100,
+      "m": 1000,
+      "condition": "d=2 random",
+      "max_load": 6,
+      "mean_load": 1.1,
+      "variance_load": 1.066,
+      "empty_fraction": 0.325
+    },
+    {
+      "alpha": 1.1,
+      "n": 1100,
+      "m": 1000,
+      "condition": "correlated rho=.9",
+      "max_load": 5,
+      "mean_load": 1.1,
+      "variance_load": 1.0860000000000003,
+      "empty_fraction": 0.33
+    },
+    {
+      "alpha": 1.1,
+      "n": 1100,
+      "m": 1000,
+      "condition": "identical choices",
+      "max_load": 5,
+      "mean_load": 1.1,
+      "variance_load": 1.208,
+      "empty_fraction": 0.349
+    },
+    {
+      "alpha": 1.2,
+      "n": 1200,
+      "m": 1000,
+      "condition": "d=1",
+      "max_load": 8,
+      "mean_load": 1.2,
+      "variance_load": 1.228,
+      "empty_fraction": 0.291
+    },
+    {
+      "alpha": 1.2,
+      "n": 1200,
+      "m": 1000,
+      "condition": "d=2 min",
+      "max_load": 3,
+      "mean_load": 1.2,
+      "variance_load": 0.558,
+      "empty_fraction": 0.174
+    },
+    {
+      "alpha": 1.2,
+      "n": 1200,
+      "m": 1000,
+      "condition": "d=3 min",
+      "max_load": 3,
+      "mean_load": 1.2,
+      "variance_load": 0.37000000000000005,
+      "empty_fraction": 0.102
+    },
+    {
+      "alpha": 1.2,
+      "n": 1200,
+      "m": 1000,
+      "condition": "d=4 min",
+      "max_load": 2,
+      "mean_load": 1.2,
+      "variance_load": 0.30800000000000005,
+      "empty_fraction": 0.074
+    },
+    {
+      "alpha": 1.2,
+      "n": 1200,
+      "m": 1000,
+      "condition": "d=2 random",
+      "max_load": 6,
+      "mean_load": 1.2,
+      "variance_load": 1.18,
+      "empty_fraction": 0.299
+    },
+    {
+      "alpha": 1.2,
+      "n": 1200,
+      "m": 1000,
+      "condition": "correlated rho=.9",
+      "max_load": 7,
+      "mean_load": 1.2,
+      "variance_load": 1.168,
+      "empty_fraction": 0.289
+    },
+    {
+      "alpha": 1.2,
+      "n": 1200,
+      "m": 1000,
+      "condition": "identical choices",
+      "max_load": 5,
+      "mean_load": 1.2,
+      "variance_load": 1.142,
+      "empty_fraction": 0.298
+    },
+    {
+      "alpha": 1.3,
+      "n": 1300,
+      "m": 1000,
+      "condition": "d=1",
+      "max_load": 5,
+      "mean_load": 1.3,
+      "variance_load": 1.258,
+      "empty_fraction": 0.27
+    },
+    {
+      "alpha": 1.3,
+      "n": 1300,
+      "m": 1000,
+      "condition": "d=2 min",
+      "max_load": 3,
+      "mean_load": 1.3,
+      "variance_load": 0.55,
+      "empty_fraction": 0.13
+    },
+    {
+      "alpha": 1.3,
+      "n": 1300,
+      "m": 1000,
+      "condition": "d=3 min",
+      "max_load": 3,
+      "mean_load": 1.3,
+      "variance_load": 0.362,
+      "empty_fraction": 0.071
+    },
+    {
+      "alpha": 1.3,
+      "n": 1300,
+      "m": 1000,
+      "condition": "d=4 min",
+      "max_load": 3,
+      "mean_load": 1.3,
+      "variance_load": 0.30999999999999994,
+      "empty_fraction": 0.047
+    },
+    {
+      "alpha": 1.3,
+      "n": 1300,
+      "m": 1000,
+      "condition": "d=2 random",
+      "max_load": 6,
+      "mean_load": 1.3,
+      "variance_load": 1.314,
+      "empty_fraction": 0.275
+    },
+    {
+      "alpha": 1.3,
+      "n": 1300,
+      "m": 1000,
+      "condition": "correlated rho=.9",
+      "max_load": 5,
+      "mean_load": 1.3,
+      "variance_load": 1.122,
+      "empty_fraction": 0.249
+    },
+    {
+      "alpha": 1.3,
+      "n": 1300,
+      "m": 1000,
+      "condition": "identical choices",
+      "max_load": 6,
+      "mean_load": 1.3,
+      "variance_load": 1.256,
+      "empty_fraction": 0.277
+    },
+    {
+      "alpha": 1.4,
+      "n": 1400,
+      "m": 1000,
+      "condition": "d=1",
+      "max_load": 7,
+      "mean_load": 1.4,
+      "variance_load": 1.332,
+      "empty_fraction": 0.237
+    },
+    {
+      "alpha": 1.4,
+      "n": 1400,
+      "m": 1000,
+      "condition": "d=2 min",
+      "max_load": 3,
+      "mean_load": 1.4,
+      "variance_load": 0.596,
+      "empty_fraction": 0.12
+    },
+    {
+      "alpha": 1.4,
+      "n": 1400,
+      "m": 1000,
+      "condition": "d=3 min",
+      "max_load": 3,
+      "mean_load": 1.4,
+      "variance_load": 0.3920000000000001,
+      "empty_fraction": 0.066
+    },
+    {
+      "alpha": 1.4,
+      "n": 1400,
+      "m": 1000,
+      "condition": "d=4 min",
+      "max_load": 3,
+      "mean_load": 1.4,
+      "variance_load": 0.33200000000000013,
+      "empty_fraction": 0.043
+    },
+    {
+      "alpha": 1.4,
+      "n": 1400,
+      "m": 1000,
+      "condition": "d=2 random",
+      "max_load": 8,
+      "mean_load": 1.4,
+      "variance_load": 1.37,
+      "empty_fraction": 0.247
+    },
+    {
+      "alpha": 1.4,
+      "n": 1400,
+      "m": 1000,
+      "condition": "correlated rho=.9",
+      "max_load": 6,
+      "mean_load": 1.4,
+      "variance_load": 1.336,
+      "empty_fraction": 0.24
+    },
+    {
+      "alpha": 1.4,
+      "n": 1400,
+      "m": 1000,
+      "condition": "identical choices",
+      "max_load": 7,
+      "mean_load": 1.4,
+      "variance_load": 1.422,
+      "empty_fraction": 0.242
+    },
+    {
+      "alpha": 1.5,
+      "n": 1500,
+      "m": 1000,
+      "condition": "d=1",
+      "max_load": 8,
+      "mean_load": 1.5,
+      "variance_load": 1.572,
+      "empty_fraction": 0.235
+    },
+    {
+      "alpha": 1.5,
+      "n": 1500,
+      "m": 1000,
+      "condition": "d=2 min",
+      "max_load": 4,
+      "mean_load": 1.5,
+      "variance_load": 0.554,
+      "empty_fraction": 0.085
+    },
+    {
+      "alpha": 1.5,
+      "n": 1500,
+      "m": 1000,
+      "condition": "d=3 min",
+      "max_load": 3,
+      "mean_load": 1.5,
+      "variance_load": 0.41,
+      "empty_fraction": 0.043
+    },
+    {
+      "alpha": 1.5,
+      "n": 1500,
+      "m": 1000,
+      "condition": "d=4 min",
+      "max_load": 3,
+      "mean_load": 1.5,
+      "variance_load": 0.312,
+      "empty_fraction": 0.021
+    },
+    {
+      "alpha": 1.5,
+      "n": 1500,
+      "m": 1000,
+      "condition": "d=2 random",
+      "max_load": 6,
+      "mean_load": 1.5,
+      "variance_load": 1.408,
+      "empty_fraction": 0.214
+    },
+    {
+      "alpha": 1.5,
+      "n": 1500,
+      "m": 1000,
+      "condition": "correlated rho=.9",
+      "max_load": 6,
+      "mean_load": 1.5,
+      "variance_load": 1.276,
+      "empty_fraction": 0.2
+    },
+    {
+      "alpha": 1.5,
+      "n": 1500,
+      "m": 1000,
+      "condition": "identical choices",
+      "max_load": 7,
+      "mean_load": 1.5,
+      "variance_load": 1.4,
+      "empty_fraction": 0.21
+    },
+    {
+      "alpha": 1.6,
+      "n": 1600,
+      "m": 1000,
+      "condition": "d=1",
+      "max_load": 7,
+      "mean_load": 1.6,
+      "variance_load": 1.636,
+      "empty_fraction": 0.208
+    },
+    {
+      "alpha": 1.6,
+      "n": 1600,
+      "m": 1000,
+      "condition": "d=2 min",
+      "max_load": 4,
+      "mean_load": 1.6,
+      "variance_load": 0.628,
+      "empty_fraction": 0.081
+    },
+    {
+      "alpha": 1.6,
+      "n": 1600,
+      "m": 1000,
+      "condition": "d=3 min",
+      "max_load": 3,
+      "mean_load": 1.6,
+      "variance_load": 0.40400000000000014,
+      "empty_fraction": 0.032
+    },
+    {
+      "alpha": 1.6,
+      "n": 1600,
+      "m": 1000,
+      "condition": "d=4 min",
+      "max_load": 3,
+      "mean_load": 1.6,
+      "variance_load": 0.3000000000000001,
+      "empty_fraction": 0.015
+    },
+    {
+      "alpha": 1.6,
+      "n": 1600,
+      "m": 1000,
+      "condition": "d=2 random",
+      "max_load": 7,
+      "mean_load": 1.6,
+      "variance_load": 1.66,
+      "empty_fraction": 0.21
+    },
+    {
+      "alpha": 1.6,
+      "n": 1600,
+      "m": 1000,
+      "condition": "correlated rho=.9",
+      "max_load": 7,
+      "mean_load": 1.6,
+      "variance_load": 1.366,
+      "empty_fraction": 0.163
+    },
+    {
+      "alpha": 1.6,
+      "n": 1600,
+      "m": 1000,
+      "condition": "identical choices",
+      "max_load": 10,
+      "mean_load": 1.6,
+      "variance_load": 1.6999999999999997,
+      "empty_fraction": 0.2
+    },
+    {
+      "alpha": 1.7,
+      "n": 1700,
+      "m": 1000,
+      "condition": "d=1",
+      "max_load": 7,
+      "mean_load": 1.7,
+      "variance_load": 1.782,
+      "empty_fraction": 0.201
+    },
+    {
+      "alpha": 1.7,
+      "n": 1700,
+      "m": 1000,
+      "condition": "d=2 min",
+      "max_load": 4,
+      "mean_load": 1.7,
+      "variance_load": 0.62,
+      "empty_fraction": 0.067
+    },
+    {
+      "alpha": 1.7,
+      "n": 1700,
+      "m": 1000,
+      "condition": "d=3 min",
+      "max_load": 3,
+      "mean_load": 1.7,
+      "variance_load": 0.384,
+      "empty_fraction": 0.019
+    },
+    {
+      "alpha": 1.7,
+      "n": 1700,
+      "m": 1000,
+      "condition": "d=4 min",
+      "max_load": 3,
+      "mean_load": 1.7,
+      "variance_load": 0.30599999999999994,
+      "empty_fraction": 0.016
+    },
+    {
+      "alpha": 1.7,
+      "n": 1700,
+      "m": 1000,
+      "condition": "d=2 random",
+      "max_load": 8,
+      "mean_load": 1.7,
+      "variance_load": 1.7979999999999998,
+      "empty_fraction": 0.201
+    },
+    {
+      "alpha": 1.7,
+      "n": 1700,
+      "m": 1000,
+      "condition": "correlated rho=.9",
+      "max_load": 6,
+      "mean_load": 1.7,
+      "variance_load": 1.558,
+      "empty_fraction": 0.178
+    },
+    {
+      "alpha": 1.7,
+      "n": 1700,
+      "m": 1000,
+      "condition": "identical choices",
+      "max_load": 7,
+      "mean_load": 1.7,
+      "variance_load": 1.6899999999999997,
+      "empty_fraction": 0.177
+    },
+    {
+      "alpha": 1.8,
+      "n": 1800,
+      "m": 1000,
+      "condition": "d=1",
+      "max_load": 8,
+      "mean_load": 1.8,
+      "variance_load": 1.7980000000000003,
+      "empty_fraction": 0.157
+    },
+    {
+      "alpha": 1.8,
+      "n": 1800,
+      "m": 1000,
+      "condition": "d=2 min",
+      "max_load": 4,
+      "mean_load": 1.8,
+      "variance_load": 0.65,
+      "empty_fraction": 0.055
+    },
+    {
+      "alpha": 1.8,
+      "n": 1800,
+      "m": 1000,
+      "condition": "d=3 min",
+      "max_load": 3,
+      "mean_load": 1.8,
+      "variance_load": 0.4000000000000001,
+      "empty_fraction": 0.019
+    },
+    {
+      "alpha": 1.8,
+      "n": 1800,
+      "m": 1000,
+      "condition": "d=4 min",
+      "max_load": 3,
+      "mean_load": 1.8,
+      "variance_load": 0.2740000000000001,
+      "empty_fraction": 0.002
+    },
+    {
+      "alpha": 1.8,
+      "n": 1800,
+      "m": 1000,
+      "condition": "d=2 random",
+      "max_load": 7,
+      "mean_load": 1.8,
+      "variance_load": 1.786,
+      "empty_fraction": 0.164
+    },
+    {
+      "alpha": 1.8,
+      "n": 1800,
+      "m": 1000,
+      "condition": "correlated rho=.9",
+      "max_load": 6,
+      "mean_load": 1.8,
+      "variance_load": 1.6180000000000003,
+      "empty_fraction": 0.146
+    },
+    {
+      "alpha": 1.8,
+      "n": 1800,
+      "m": 1000,
+      "condition": "identical choices",
+      "max_load": 6,
+      "mean_load": 1.8,
+      "variance_load": 1.734,
+      "empty_fraction": 0.166
+    },
+    {
+      "alpha": 1.9,
+      "n": 1900,
+      "m": 1000,
+      "condition": "d=1",
+      "max_load": 6,
+      "mean_load": 1.9,
+      "variance_load": 1.858,
+      "empty_fraction": 0.158
+    },
+    {
+      "alpha": 1.9,
+      "n": 1900,
+      "m": 1000,
+      "condition": "d=2 min",
+      "max_load": 4,
+      "mean_load": 1.9,
+      "variance_load": 0.68,
+      "empty_fraction": 0.051
+    },
+    {
+      "alpha": 1.9,
+      "n": 1900,
+      "m": 1000,
+      "condition": "d=3 min",
+      "max_load": 3,
+      "mean_load": 1.9,
+      "variance_load": 0.368,
+      "empty_fraction": 0.015
+    },
+    {
+      "alpha": 1.9,
+      "n": 1900,
+      "m": 1000,
+      "condition": "d=4 min",
+      "max_load": 4,
+      "mean_load": 1.9,
+      "variance_load": 0.308,
+      "empty_fraction": 0.007
+    },
+    {
+      "alpha": 1.9,
+      "n": 1900,
+      "m": 1000,
+      "condition": "d=2 random",
+      "max_load": 9,
+      "mean_load": 1.9,
+      "variance_load": 1.882,
+      "empty_fraction": 0.139
+    },
+    {
+      "alpha": 1.9,
+      "n": 1900,
+      "m": 1000,
+      "condition": "correlated rho=.9",
+      "max_load": 8,
+      "mean_load": 1.9,
+      "variance_load": 1.7,
+      "empty_fraction": 0.127
+    },
+    {
+      "alpha": 1.9,
+      "n": 1900,
+      "m": 1000,
+      "condition": "identical choices",
+      "max_load": 8,
+      "mean_load": 1.9,
+      "variance_load": 1.9020000000000001,
+      "empty_fraction": 0.148
+    },
+    {
+      "alpha": 2.0,
+      "n": 2000,
+      "m": 1000,
+      "condition": "d=1",
+      "max_load": 8,
+      "mean_load": 2.0,
+      "variance_load": 1.988,
+      "empty_fraction": 0.144
+    },
+    {
+      "alpha": 2.0,
+      "n": 2000,
+      "m": 1000,
+      "condition": "d=2 min",
+      "max_load": 4,
+      "mean_load": 2.0,
+      "variance_load": 0.712,
+      "empty_fraction": 0.04
+    },
+    {
+      "alpha": 2.0,
+      "n": 2000,
+      "m": 1000,
+      "condition": "d=3 min",
+      "max_load": 4,
+      "mean_load": 2.0,
+      "variance_load": 0.394,
+      "empty_fraction": 0.005
+    },
+    {
+      "alpha": 2.0,
+      "n": 2000,
+      "m": 1000,
+      "condition": "d=4 min",
+      "max_load": 3,
+      "mean_load": 2.0,
+      "variance_load": 0.29,
+      "empty_fraction": 0.003
+    },
+    {
+      "alpha": 2.0,
+      "n": 2000,
+      "m": 1000,
+      "condition": "d=2 random",
+      "max_load": 8,
+      "mean_load": 2.0,
+      "variance_load": 1.994,
+      "empty_fraction": 0.135
+    },
+    {
+      "alpha": 2.0,
+      "n": 2000,
+      "m": 1000,
+      "condition": "correlated rho=.9",
+      "max_load": 8,
+      "mean_load": 2.0,
+      "variance_load": 2.018,
+      "empty_fraction": 0.128
+    },
+    {
+      "alpha": 2.0,
+      "n": 2000,
+      "m": 1000,
+      "condition": "identical choices",
+      "max_load": 8,
+      "mean_load": 2.0,
+      "variance_load": 2.046,
+      "empty_fraction": 0.138
+    }
+  ],
+  "max_load_summary": [
+    {
+      "alpha": 0.5,
+      "d": 1,
+      "mean_max_load": 4.04,
+      "sd_max_load": 0.45460605656619524
+    },
+    {
+      "alpha": 0.5,
+      "d": 2,
+      "mean_max_load": 2.04,
+      "sd_max_load": 0.2
+    },
+    {
+      "alpha": 0.5,
+      "d": 3,
+      "mean_max_load": 2.0,
+      "sd_max_load": 0.0
+    },
+    {
+      "alpha": 0.5,
+      "d": 4,
+      "mean_max_load": 2.0,
+      "sd_max_load": 0.0
+    },
+    {
+      "alpha": 0.75,
+      "d": 1,
+      "mean_max_load": 4.76,
+      "sd_max_load": 0.7788880963698616
+    },
+    {
+      "alpha": 0.75,
+      "d": 2,
+      "mean_max_load": 2.92,
+      "sd_max_load": 0.2768874620972691
+    },
+    {
+      "alpha": 0.75,
+      "d": 3,
+      "mean_max_load": 2.08,
+      "sd_max_load": 0.2768874620972691
+    },
+    {
+      "alpha": 0.75,
+      "d": 4,
+      "mean_max_load": 2.0,
+      "sd_max_load": 0.0
+    },
+    {
+      "alpha": 1.0,
+      "d": 1,
+      "mean_max_load": 5.32,
+      "sd_max_load": 0.7483314773547883
+    },
+    {
+      "alpha": 1.0,
+      "d": 2,
+      "mean_max_load": 3.04,
+      "sd_max_load": 0.2
+    },
+    {
+      "alpha": 1.0,
+      "d": 3,
+      "mean_max_load": 2.36,
+      "sd_max_load": 0.48989794855663565
+    },
+    {
+      "alpha": 1.0,
+      "d": 4,
+      "mean_max_load": 2.0,
+      "sd_max_load": 0.0
+    },
+    {
+      "alpha": 1.25,
+      "d": 1,
+      "mean_max_load": 6.32,
+      "sd_max_load": 0.8524474568362947
+    },
+    {
+      "alpha": 1.25,
+      "d": 2,
+      "mean_max_load": 3.16,
+      "sd_max_load": 0.37416573867739417
+    },
+    {
+      "alpha": 1.25,
+      "d": 3,
+      "mean_max_load": 3.0,
+      "sd_max_load": 0.0
+    },
+    {
+      "alpha": 1.25,
+      "d": 4,
+      "mean_max_load": 2.56,
+      "sd_max_load": 0.5066228051190221
+    },
+    {
+      "alpha": 1.5,
+      "d": 1,
+      "mean_max_load": 6.84,
+      "sd_max_load": 0.6244997998398398
+    },
+    {
+      "alpha": 1.5,
+      "d": 2,
+      "mean_max_load": 3.56,
+      "sd_max_load": 0.5066228051190221
+    },
+    {
+      "alpha": 1.5,
+      "d": 3,
+      "mean_max_load": 3.0,
+      "sd_max_load": 0.0
+    },
+    {
+      "alpha": 1.5,
+      "d": 4,
+      "mean_max_load": 3.0,
+      "sd_max_load": 0.0
+    },
+    {
+      "alpha": 2.0,
+      "d": 1,
+      "mean_max_load": 7.84,
+      "sd_max_load": 0.7461009761866464
+    },
+    {
+      "alpha": 2.0,
+      "d": 2,
+      "mean_max_load": 4.0,
+      "sd_max_load": 0.0
+    },
+    {
+      "alpha": 2.0,
+      "d": 3,
+      "mean_max_load": 3.52,
+      "sd_max_load": 0.5099019513592785
+    },
+    {
+      "alpha": 2.0,
+      "d": 4,
+      "mean_max_load": 3.0,
+      "sd_max_load": 0.0
+    }
+  ],
+  "two_choice_table_costs": [
+    {
+      "alpha": 0.5,
+      "policy": "one",
+      "max_chain": 5,
+      "mean_success_search_probes": 3.248,
+      "p95_success_search_probes": 4.0,
+      "mean_miss_search_probes": 2.942,
+      "mean_chain_load": 0.5
+    },
+    {
+      "alpha": 0.5,
+      "policy": "random",
+      "max_chain": 4,
+      "mean_success_search_probes": 3.486,
+      "p95_success_search_probes": 5.0,
+      "mean_miss_search_probes": 2.987,
+      "mean_chain_load": 0.5
+    },
+    {
+      "alpha": 0.5,
+      "policy": "min",
+      "max_chain": 2,
+      "mean_success_search_probes": 3.27,
+      "p95_success_search_probes": 4.0,
+      "mean_miss_search_probes": 2.977,
+      "mean_chain_load": 0.5
+    },
+    {
+      "alpha": 0.75,
+      "policy": "one",
+      "max_chain": 4,
+      "mean_success_search_probes": 3.3306666666666667,
+      "p95_success_search_probes": 4.0,
+      "mean_miss_search_probes": 3.512,
+      "mean_chain_load": 0.75
+    },
+    {
+      "alpha": 0.75,
+      "policy": "random",
+      "max_chain": 5,
+      "mean_success_search_probes": 3.7053333333333334,
+      "p95_success_search_probes": 6.0,
+      "mean_miss_search_probes": 3.487,
+      "mean_chain_load": 0.75
+    },
+    {
+      "alpha": 0.75,
+      "policy": "min",
+      "max_chain": 3,
+      "mean_success_search_probes": 3.44,
+      "p95_success_search_probes": 5.0,
+      "mean_miss_search_probes": 3.479,
+      "mean_chain_load": 0.75
+    },
+    {
+      "alpha": 1.0,
+      "policy": "one",
+      "max_chain": 5,
+      "mean_success_search_probes": 3.452,
+      "p95_success_search_probes": 5.0,
+      "mean_miss_search_probes": 3.986,
+      "mean_chain_load": 1.0
+    },
+    {
+      "alpha": 1.0,
+      "policy": "random",
+      "max_chain": 5,
+      "mean_success_search_probes": 3.95,
+      "p95_success_search_probes": 6.0,
+      "mean_miss_search_probes": 4.034,
+      "mean_chain_load": 1.0
+    },
+    {
+      "alpha": 1.0,
+      "policy": "min",
+      "max_chain": 3,
+      "mean_success_search_probes": 3.571,
+      "p95_success_search_probes": 5.0,
+      "mean_miss_search_probes": 3.993,
+      "mean_chain_load": 1.0
+    },
+    {
+      "alpha": 1.25,
+      "policy": "one",
+      "max_chain": 6,
+      "mean_success_search_probes": 3.5888,
+      "p95_success_search_probes": 5.0,
+      "mean_miss_search_probes": 4.502,
+      "mean_chain_load": 1.25
+    },
+    {
+      "alpha": 1.25,
+      "policy": "random",
+      "max_chain": 6,
+      "mean_success_search_probes": 4.2592,
+      "p95_success_search_probes": 7.0,
+      "mean_miss_search_probes": 4.44,
+      "mean_chain_load": 1.25
+    },
+    {
+      "alpha": 1.25,
+      "policy": "min",
+      "max_chain": 3,
+      "mean_success_search_probes": 3.7448,
+      "p95_success_search_probes": 6.0,
+      "mean_miss_search_probes": 4.468,
+      "mean_chain_load": 1.25
+    },
+    {
+      "alpha": 1.5,
+      "policy": "one",
+      "max_chain": 9,
+      "mean_success_search_probes": 3.772666666666667,
+      "p95_success_search_probes": 6.0,
+      "mean_miss_search_probes": 4.994,
+      "mean_chain_load": 1.5
+    },
+    {
+      "alpha": 1.5,
+      "policy": "random",
+      "max_chain": 9,
+      "mean_success_search_probes": 4.514666666666667,
+      "p95_success_search_probes": 7.0,
+      "mean_miss_search_probes": 5.03,
+      "mean_chain_load": 1.5
+    },
+    {
+      "alpha": 1.5,
+      "policy": "min",
+      "max_chain": 3,
+      "mean_success_search_probes": 3.937333333333333,
+      "p95_success_search_probes": 6.0,
+      "mean_miss_search_probes": 5.028,
+      "mean_chain_load": 1.5
+    },
+    {
+      "alpha": 2.0,
+      "policy": "one",
+      "max_chain": 8,
+      "mean_success_search_probes": 3.997,
+      "p95_success_search_probes": 6.0,
+      "mean_miss_search_probes": 6.007,
+      "mean_chain_load": 2.0
+    },
+    {
+      "alpha": 2.0,
+      "policy": "random",
+      "max_chain": 8,
+      "mean_success_search_probes": 4.928,
+      "p95_success_search_probes": 8.0,
+      "mean_miss_search_probes": 6.002,
+      "mean_chain_load": 2.0
+    },
+    {
+      "alpha": 2.0,
+      "policy": "min",
+      "max_chain": 4,
+      "mean_success_search_probes": 4.2925,
+      "p95_success_search_probes": 7.0,
+      "mean_miss_search_probes": 5.953,
+      "mean_chain_load": 2.0
+    }
+  ]
+}

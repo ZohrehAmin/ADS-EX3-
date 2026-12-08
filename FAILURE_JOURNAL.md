@@ -22,8 +22,32 @@ Act2 :
    *F3a:
       *Prediction: In the case two functions (h1 and h2) are not independent, it is predicted that the performance do not increase, because they do not support prevention from collisions because  in the case of collision they produce same keys again. We just have twice as much space compared to the single hash function. To be more precise the largest chain will be expected to be as half length.
 
+      * Observation:At alpha = 1.0 (m=1000), the maximum load for independent d=2 was 3. When I set the correlation to rho = 0.9, the maximum load doubled to 6. When the two hash functions were completely identical (h1=h2), the maximum load reached 7, which behaves just like the single-choice baseline (d=1).
+
+      * Gap: As i mention in prediction section , I expected that independent hash functions will not affect the performance significantly. So, there is no gap between my prediction and obtained results and even identical hashes completely destroyed the “Power of Two Choices” effect.
+
+      * Reasons:The algorithm needs the second bucket candidate to be independent to provide new choices. When h2 is correlated with or identical to h1 both choices point to the exact same or neighboring buckets, so no new placement information is gained.
+
+      * How to overcome: The solution is simply using tow independent hash functions.
+
    *F3b:
       *prediction: choosing a bucket randomly do not lead to choose better bucket. It is expected that it will be better than having one hash function but not as good as choosing a bucket by previous obtained information.  
 
+      * observation: At alpha = 1.0, when I inspected successful lookup probe costs (including hash evaluations), one-choice required 3.452 probes. Picking the least-loaded of two candidates needed 3.571 probes. But giving two candidate buckets and picking one randomly gave the worst performance at 3.950 probes.
+
+      * Gaps: I thought that having two random options would at least help balance keys better than a single choice, even if picked randomly. Surprisingly, random destination had the highest probe cost (3.950), which was worse than both least-loaded (3.571) and simple single-choice (3.452). 
+
+      * Why: Random choice adds the computational cost of evaluating two hashes without using the load information. Randomness alone does not balance the load; it is the comparison rule (choosing the minimum) that creates balanced chains.
+
+      * How to overcome: choosing bucket firstly by h1 hash function then in the case of non empty entry using the other hash function and compering two obtained entries can be helpfull. Based on results, comparing two entries of two hash functions in advance is worse than having only one hash function. 
+
    *F3c:
       *prediction: It is expected that having two hash functions and choosing a bucket which is emptier, has its own cost . The overhead is to process twice and jumping in memory to check two palces which cause latency.
+
+      * Observation: At alpha = 1.0, the least-loaded two-choice policy had an average lookup cost of 3.571 probes, compared to 3.452 probes for standard one-choice. At low load factors, chains are already short (often 0 or 1 item), so evaluating two hashes and checking two memory locations added an extra overhead that outweighed the tiny reduction in chain length.
+
+      Gaps: I predicted that the two-choice would  not be too faster  in total lookup operations because it always checks at least two entries . In reality, at alpha = 1.0, single-choice was actually slightly cheaper in total probes (3.452 vs 3.571) because it only computes one hash and accesses one bucket. so, there is no big gap between my prediction and obtained results.
+
+      * Why: Each lookup pays for evaluating candidate hashes plus traversing chains. At moderate or low load factors, the chains in standard chaining are not long enough to justify the constant overhead of calculating a second hash.
+
+      * How to overcome: The Power of Two Choices is only advantageous when the penalty of long chains heavily exceeds the fixed cost of evaluating two hashes and two memory reads.
