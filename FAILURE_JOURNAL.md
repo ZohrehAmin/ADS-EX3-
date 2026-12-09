@@ -81,12 +81,53 @@ Act3 :
 Act4 :
    F5:
       * Prediction: For reaching failure in this task we need at least 3 keys which refer to same entries in two tables to show the eternal loop. A,B and C are the elements to insert in cuckoo hash table. h1 refers them to the entry 0 in table 1 and h2 refers them to entry 2 in table 2 . A is inserted successfully. B evict A and B is inserted successfully then A inserted in table 2 successfully . by the insertion C the problem will appeaared. C evict B from table 1 to table 2 ,B evict A from table 2 to table 1,then A evic C from table 1 to table 2, again c evict B and so on.
+
+      * Observation: Inserting 3 different key by two hash function h1=0 and h2 =0 , after 6 step system reached the first spet exectly and start to execute a infinit loop. 
+
+      * Gaps: As predicted 3 different keys and two bad hash function were enough to reach failure. However, I did not predict the exact number of steps needed to face failure. 
+
+      * Why: In fact the reason is the imposibility of place 3 keys in two places. So, according to original algorithm they push each other out of tables sequently. 
+
+      * How to overcome:I believe Using convinient hash functions is the best solution. Choosing hash functions who are independent and with minimal collision plays the main role to overcome this obstacle. 
    F6:
       * Prediction: To define L (cutoff dilemma) we should obtain a trade off between the number of false warnings and the cost of rehashing and the risk of wasted work. As L gorws, the number of false warning  and the number of rehashing will decrease but the risk of wasted work will increase. 
+      
+      * Observation: When L is low the false warning rate reached 1 (100%), while wasted work caused only 83.0 replacements. As L increased to 24 and higher the false warnings decreased to zero, while wasted work boosted to 384.5 for L=64. The elbow was seen in L=16 where wasted work was 334.5 and false warning rate was 0.0862.
+
+      * Gaps:The chain of successful replacements forr alpha = .44 was too longer than predictions.
+      * Why: decreasing L halts the path to replacement entries before the deadlock(false warning).On the other hand, increasing L causesthe algorithm to continue circulating pointlessly within connected elements which contain several loops.
+
+      * How to overcome: Detemine L optimally  or using graph detecting algorithm to prevent circuling pointlessly.
    F7:
       * Prediction: To predict maximum alpha with which there is no loop and every elements can be placed in tables without rehashing , if we have two tables of size m (cumulatively 2m) and n elements I predict alpha = 0.9 while n=m.
+
+      * Observation: Considering result of this failure the insertion success  was 100% until the alpha passed the ration of .4348 and the ratio of m/n >=1.15. Within the critical range of 0.9 < m/n <= 1 (alpha = 0.5 to 0.55) the probability of success went to a free fall. Finally, within m/n =0.7 it reached absolut zero.
+
+      * Gaps: The deline in performace was predicted to be linear but the system's behavior was like a cliff at alpha = 0.5.
+
+      * Why: Seemingly, thetheory of Erdős–Rényi which is proved by different scientists says that when alpha reaches the half of tables entries the cuckoo hashing fail completely. 
+
+      * How to overcome: The solution is resize the tables and rehash.
    F8:
       * Prediction: It is predicted that simple hash functions such as f(x)= x mod z which produce repetative keys can make cuckoo hashing fail easily. The alpha in which cuckoo hashing fail largely depends on that functions. All in All the cuckoo hashing can easily ends in failure by alpha even less the 0.2 if the hash functions are enough inefficient.
+      
+      * Observation: Naive linear modulo for all alpha = .1 till .45 faced full failure. Contrary to the predictions, Simple tabulation up to alpha =0.3 was stable and remain successful with th rate of 1.0; at alpha = 0.45 it reached 0.829 performance which is equal to the rate for independent hash2.
+
+      * Gaps: It was expected that the independent hash 2 was significantly better than simple tabultion. however, they apearred equal or even simple tabulation was better.
+
+      * Why: Seemingly,In 2011, two renowned theoretical computer scientists, Mihai Pătrașcu and Mikkel Thorup, proved mathematically in a groundbreaking paper (which won the STOC/JACM Best Paper award):
+
+         Although Simple Tabulation is not a fully random hash function—being only 3-independent—its unique bitwise structure and XOR operations allow it to perform just like a fully random hash function in complex data structures such as Cuckoo Hashing and Linear Probing, effectively reducing failures caused by structured data to zero.
+
+      * How to overcome:Using simple tabulation and independent hash2 to reach more success.
    F9:
       * Prediction:for prediction of defects of AI there are some faults can be made by AI such as failure to detect loops, fogetting to place last evicted element and problem with repetative keys.
+      
+      * Observation: For the first attempt, the AI generated a code with a fault in which when it confront an empty entry place the element there and return none to replace in other table. i=In second attempt there was a significant bug in plot by studying it became clear that code generated different random seeds for that experiment instead of same seeds. third fault was related to insertion of repetative key which should be recognized in the first step.
+
+      * Gaps: It was predicted that AI has no fault in such ways.
+
+      * Why:It can easily make fault if we focus only on finding a place for elements and forget about replacement of previous element. 
+
+      * How to overcome:check the repeating key before insertion.
 

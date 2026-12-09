@@ -1,0 +1,228 @@
+{
+  "seed": 20260217,
+  "f5_eternal_loop": {
+    "m": 4,
+    "adversarial_keys": [
+      101,
+      102,
+      103
+    ],
+    "cycle_detected": true,
+    "first_repeat_step": 6,
+    "cycle_period": 6,
+    "state_snapshot_step_0": "(103, 1, (101, None, None, None), (102, None, None, None))",
+    "state_snapshot_repeat": "(103, 1, (101, None, None, None), (102, None, None, None))"
+  },
+  "f6_cutoff_dilemma": [
+    {
+      "L": 2,
+      "false_alarm_rate": 1.0,
+      "wasted_work_mean": 83.0,
+      "total_feasible": 58,
+      "infeasible_trials": 2
+    },
+    {
+      "L": 4,
+      "false_alarm_rate": 0.9827586206896551,
+      "wasted_work_mean": 217.0,
+      "total_feasible": 58,
+      "infeasible_trials": 2
+    },
+    {
+      "L": 6,
+      "false_alarm_rate": 0.7068965517241379,
+      "wasted_work_mean": 288.0,
+      "total_feasible": 58,
+      "infeasible_trials": 2
+    },
+    {
+      "L": 8,
+      "false_alarm_rate": 0.39655172413793105,
+      "wasted_work_mean": 326.5,
+      "total_feasible": 58,
+      "infeasible_trials": 2
+    },
+    {
+      "L": 12,
+      "false_alarm_rate": 0.1724137931034483,
+      "wasted_work_mean": 330.5,
+      "total_feasible": 58,
+      "infeasible_trials": 2
+    },
+    {
+      "L": 16,
+      "false_alarm_rate": 0.08620689655172414,
+      "wasted_work_mean": 334.5,
+      "total_feasible": 58,
+      "infeasible_trials": 2
+    },
+    {
+      "L": 24,
+      "false_alarm_rate": 0.0,
+      "wasted_work_mean": 342.5,
+      "total_feasible": 58,
+      "infeasible_trials": 2
+    },
+    {
+      "L": 32,
+      "false_alarm_rate": 0.0,
+      "wasted_work_mean": 350.5,
+      "total_feasible": 58,
+      "infeasible_trials": 2
+    },
+    {
+      "L": 64,
+      "false_alarm_rate": 0.0,
+      "wasted_work_mean": 382.5,
+      "total_feasible": 58,
+      "infeasible_trials": 2
+    }
+  ],
+  "f7_load_wall": [
+    {
+      "m_over_n": 0.7,
+      "alpha_total": 0.7143,
+      "success_prob": 0.0
+    },
+    {
+      "m_over_n": 0.75,
+      "alpha_total": 0.6667,
+      "success_prob": 0.0222
+    },
+    {
+      "m_over_n": 0.8,
+      "alpha_total": 0.625,
+      "success_prob": 0.0444
+    },
+    {
+      "m_over_n": 0.85,
+      "alpha_total": 0.5882,
+      "success_prob": 0.2444
+    },
+    {
+      "m_over_n": 0.9,
+      "alpha_total": 0.5556,
+      "success_prob": 0.4889
+    },
+    {
+      "m_over_n": 0.95,
+      "alpha_total": 0.5263,
+      "success_prob": 0.6889
+    },
+    {
+      "m_over_n": 1.0,
+      "alpha_total": 0.5,
+      "success_prob": 0.8889
+    },
+    {
+      "m_over_n": 1.05,
+      "alpha_total": 0.4762,
+      "success_prob": 0.9556
+    },
+    {
+      "m_over_n": 1.1,
+      "alpha_total": 0.4545,
+      "success_prob": 0.8889
+    },
+    {
+      "m_over_n": 1.15,
+      "alpha_total": 0.4348,
+      "success_prob": 1.0
+    },
+    {
+      "m_over_n": 1.2,
+      "alpha_total": 0.4167,
+      "success_prob": 1.0
+    },
+    {
+      "m_over_n": 1.25,
+      "alpha_total": 0.4,
+      "success_prob": 0.9556
+    },
+    {
+      "m_over_n": 1.3,
+      "alpha_total": 0.3846,
+      "success_prob": 1.0
+    },
+    {
+      "m_over_n": 1.35,
+      "alpha_total": 0.3704,
+      "success_prob": 0.9778
+    },
+    {
+      "m_over_n": 1.4,
+      "alpha_total": 0.3571,
+      "success_prob": 1.0
+    },
+    {
+      "m_over_n": 1.45,
+      "alpha_total": 0.3448,
+      "success_prob": 1.0
+    },
+    {
+      "m_over_n": 1.5,
+      "alpha_total": 0.3333,
+      "success_prob": 1.0
+    }
+  ],
+  "f8_weak_hash": [
+    {
+      "alpha": 0.1,
+      "naive_success": 0.0,
+      "two_indep_success": 1.0,
+      "tabulation_success": 1.0
+    },
+    {
+      "alpha": 0.15,
+      "naive_success": 0.0,
+      "two_indep_success": 0.971,
+      "tabulation_success": 1.0
+    },
+    {
+      "alpha": 0.2,
+      "naive_success": 0.0,
+      "two_indep_success": 1.0,
+      "tabulation_success": 1.0
+    },
+    {
+      "alpha": 0.25,
+      "naive_success": 0.0,
+      "two_indep_success": 0.971,
+      "tabulation_success": 1.0
+    },
+    {
+      "alpha": 0.3,
+      "naive_success": 0.0,
+      "two_indep_success": 1.0,
+      "tabulation_success": 1.0
+    },
+    {
+      "alpha": 0.35,
+      "naive_success": 0.0,
+      "two_indep_success": 0.886,
+      "tabulation_success": 0.943
+    },
+    {
+      "alpha": 0.4,
+      "naive_success": 0.0,
+      "two_indep_success": 0.771,
+      "tabulation_success": 0.857
+    },
+    {
+      "alpha": 0.45,
+      "naive_success": 0.0,
+      "two_indep_success": 0.829,
+      "tabulation_success": 0.829
+    }
+  ],
+  "f9_machine_draft": {
+    "bug1_lost_in_flight": {
+      "dropped_key": 30,
+      "silent_data_loss_verified": true
+    },
+    "bug2_duplicate_corruption": {
+      "key": 3,
+      "simultaneous_copies_in_t1_and_t2": true
+    }
+  }
+}
