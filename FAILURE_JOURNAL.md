@@ -51,3 +51,11 @@ Act2 :
       * Why: Each lookup pays for evaluating candidate hashes plus traversing chains. At moderate or low load factors, the chains in standard chaining are not long enough to justify the constant overhead of calculating a second hash.
 
       * How to overcome: The Power of Two Choices is only advantageous when the penalty of long chains heavily exceeds the fixed cost of evaluating two hashes and two memory reads.
+
+Act3 :
+   F4a:
+      * Prediction: It is expected that If deletion is implemented naively by just marking an occupied entry as EMPTY (None), any subsequent key that probed past this entry during insertion will become unfindable (a false negative): insert key A at entry h, insert key B which collides at h and probes to (h+1), then naively delete key A. A lookup for key B will inspect entry h, see it empty, terminate early. Both Backward-Shift deletion and Tombstones will fix this, with Backward-Shift keeping probe lengths minimum without accumulating empty entries.
+
+   F4b:
+      * Prediction: Robin Hood early termination assumes that along any probe sequence, the displacement (distance from main entry)
+      is non-decreasing. If I intentionally break this invariant an incoming key can wrongly displace an existing key or be placed out of order. During lookup with early termination, return a false negative for a key that is actually present in next entries.
